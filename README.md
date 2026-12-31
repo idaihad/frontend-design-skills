@@ -4,7 +4,7 @@
 
 **Eight strict visual directions for AI coding agents, so every site they build looks designed.**
 
-For Claude Code, Codex, and Gemini CLI
+For Claude, Claude Code, Codex, and Gemini CLI
 
 [Install](#install) · [Use](#use) · [The eight anchors](#the-eight-anchors) · [What it enforces](#what-it-enforces) · [Author](#author)
 
@@ -18,21 +18,43 @@ Left alone, coding agents tend to produce the same safe page. This skill makes t
 
 ## Install
 
-These commands work in bash, zsh, and PowerShell, and install the skill for all your projects.
+### Claude app (web and desktop)
 
-**Claude Code**
+1. Open **Plugins** in the sidebar.
+2. Click **Add**, then **Add marketplace**.
+3. In **URL**, enter `idaihad/frontend-design-skills`.
+4. Leave **Sync automatically** on to get updates, then click **Sync**.
+5. Find **frontend-design-skills** on the Plugins page and add it if it is not already on.
+6. Start a new chat and ask for a page, or type `/` and pick the skill.
+
+On a Team or Enterprise plan, adding a marketplace may need an owner.
+
+**Without a marketplace:** download [`SKILL.md`](SKILL.md), then choose **Add**, **Upload plugin**, and select the file. This copy does not update by itself.
+
+### Claude Code
+
+Run these inside a Claude Code session:
+
+```text
+/plugin marketplace add idaihad/frontend-design-skills
+/plugin install frontend-design-skills@idaihad-skills
+```
+
+Or clone it as a plain skill. Use one method, not both, or the skill loads twice.
 
 ```bash
 git clone https://github.com/idaihad/frontend-design-skills.git "$HOME/.claude/skills/frontend-design"
 ```
 
-**Codex**
+The clone commands on this page work in bash, zsh, and PowerShell, and install the skill for all your projects.
+
+### Codex
 
 ```bash
 git clone https://github.com/idaihad/frontend-design-skills.git "$HOME/.agents/skills/frontend-design"
 ```
 
-**Gemini CLI**
+### Gemini CLI
 
 ```bash
 gemini skills install https://github.com/idaihad/frontend-design-skills.git
@@ -45,7 +67,7 @@ gemini skills install https://github.com/idaihad/frontend-design-skills.git
 
 **One project only:** clone into the project instead of your home folder. Use `.claude/skills/frontend-design` for Claude Code, or `.agents/skills/frontend-design` for Codex and Gemini CLI.
 
-**Update:** run `git pull` inside the cloned folder. For Gemini CLI, run `gemini skills uninstall frontend-design`, then install again.
+**Update:** run `git pull` inside the cloned folder. For the Claude Code plugin, run `claude plugin marketplace update idaihad-skills`, then `claude plugin update frontend-design-skills@idaihad-skills` in your terminal. For Gemini CLI, run `gemini skills uninstall frontend-design`, then install again.
 
 </details>
 
@@ -63,7 +85,7 @@ Name an anchor if you already know the direction:
 Restyle this pricing page. Use the Swiss anchor.
 ```
 
-To call the skill directly, type `/frontend-design` in Claude Code or `$frontend-design` in Codex.
+To call the skill directly, type `/frontend-design` in Claude Code (`/frontend-design-skills:frontend-design` if you installed the plugin) or `$frontend-design` in Codex.
 
 ## The eight anchors
 

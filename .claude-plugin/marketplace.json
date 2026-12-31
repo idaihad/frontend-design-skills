@@ -1,0 +1,12 @@
+{
+  "name": "idaihad-skills",
+  "description": "Frontend design skills by Asfandyar Khan.",
+  "owner": { "name": "Asfandyar Khan" },
+  "plugins": [
+    {
+      "name": "frontend-design-skills",
+      "source": "./",
+      "description": "Eight strict visual directions for building distinctive frontends."
+    }
+  ]
+}

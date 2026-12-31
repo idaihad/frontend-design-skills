@@ -1,0 +1,8 @@
+{
+  "name": "frontend-design-skills",
+  "description": "Eight strict visual directions for building distinctive frontends.",
+  "author": { "name": "Asfandyar Khan" },
+  "homepage": "https://github.com/idaihad/frontend-design-skills",
+  "license": "MIT",
+  "skills": ["./"]
+}
